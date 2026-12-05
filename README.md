@@ -22,8 +22,8 @@ The whole idea of the video in one line: **an AI agent is a language model that 
 ## Setup
 
 ```bash
-git clone <this repo>
-cd ai-research-agent
+git clone https://github.com/kumarsomeshunos/what-are-agents-yt.git
+cd what-are-agents-yt
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
