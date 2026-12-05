@@ -1,0 +1,20 @@
+searching: global deal to cut shipping emissions delayed
+reading results...
+searching: IMO shipping emissions deal delayed October 2027
+reading results...
+searching: "October 2027" IMO shipping emissions Washington Saudi
+reading results...
+writing the brief...
+
+The International Maritime Organization (IMO) delayed formal adoption of its global shipping emissions deal, originally scheduled for October 2025, until October 2027 amid ongoing diplomatic deadlock. 
+
+Key reasons for the postponement include:
+* **Opposition to carbon pricing:** A Washington-led pushback, alongside resistance from Saudi Arabia and Russia, blocked consensus over introducing a proposed emissions pricing mechanism.
+* **Competing proposals:** Technical talks ended without a breakthrough as governments split on alternatives, China and Norway proposed cleaner-fuel incentives, while Japan and several Middle Eastern states favored letting shipowners directly finance maritime decarbonization projects.
+* **Unresolved framework rules:** Member states remain divided over emissions reduction targets, fuel certification requirements, and transition timelines, pushing expected implementation to 2030.
+
+**Sources**
+* [AFP](https://www.afp.com/en/maritime-sectors-decarbonisation-deal-delayed-again)
+* [Environmental Defense Fund](https://www.edf.org/media/imo-agreement-delayed-further-countries-seek-path-global-framework-decarbonize-shipping)
+* [Cyprus Mail](https://cyprus-mail.com/2026/12/01/imo-emissions-deal-slips-towards-2027-as-cyprus-shipowners-are-left-waiting)
+* [Hylios](https://www.hylios.com/intelligence/imo-delays-shipping-decarbonization-rules-until-2027)
